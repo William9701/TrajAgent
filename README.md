@@ -383,7 +383,7 @@ If you find this work helpful, please cite our paper:
 
 For questions, please contact us through:
 - Submit an Issue
-- Send email to [hiimingwei@gmail.com]
+- Send email to [williamobi818@gmail.com](mailto:williamobi818@gmail.com) (Obi William)
 
 ---
 
